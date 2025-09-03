@@ -1,0 +1,36 @@
+{
+  "name": "nodejs-hw-01",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "get-all": "node src/scripts/getAllContacts",
+    "generate": "node src/scripts/generateContacts.js",
+    "add-one": "node src/scripts/addOneContact.js",
+    "count": "node src/scripts/countContacts.js",
+    "remove-last": "node src/scripts/removeLastContact.js",
+    "remove-all": "node src/scripts/removeAllContacts.js",
+    "dev": "nodemon src/index.js",
+    "start": "node ./src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OleksandrRiabokon91/nodejs-hw-01.git"
+  },
+  "keywords": [],
+  "author": "Oleksandr Riabokon <riabokon.oleksandr@gmail.com>",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OleksandrRiabokon91/nodejs-hw-01/issues"
+  },
+  "homepage": "https://github.com/OleksandrRiabokon91/nodejs-hw-01#readme",
+  "devDependencies": {
+    "@eslint/js": "^9.34.0",
+    "@faker-js/faker": "^10.0.0",
+    "eslint": "^9.34.0",
+    "globals": "^16.3.0",
+    "nodemon": "^3.1.10"
+  }
+}
